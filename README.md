@@ -1,6 +1,8 @@
+<div align="center">
 <a href="https://github.com/abhikhokhar" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=Raleway&weight=600&size=32&duration=3000&pause=1200&color=2BE642&center=true&vCenter=true&width=800&height=70&lines=Full-Stack+Developer;AI+%2F+GenAI+Engineer;RAG+%26+Vector+Search+Builder;B.Tech+%40+NSUT" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Raleway&weight=600&size=32&duration=3000&pause=1200&color=2BE642&center=true&vCenter=true&width=800&height=70&lines=Full-Stack+Developer;AI+%2F+GenAI+Engineer;RAG+%26+Vector+Search+Builder" alt="Typing SVG" />
 </a>
+</div>
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/1af8b5bb-fa00-44c1-b5aa-c75e988437e4" width="100%" />
