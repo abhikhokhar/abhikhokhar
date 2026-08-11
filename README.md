@@ -10,7 +10,7 @@
 
 <div align="center">
 
-I build production AI systems — not prompt wrappers.
+Turning LLMs into grounded, retrieval-backed systems — RAG pipelines, vector search, and real infrastructure behind the API calls
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-abhikhokhar.tech-000?style=for-the-badge&logo=vercel&logoColor=white)](https://abhikhokhar.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhi-khokhar-131851284/)
@@ -104,7 +104,7 @@ Full-stack anonymous messaging platform with real-time delivery.
 - Groq-powered AI message suggestions
 - OTP-verified auth with JWT + bcrypt, push notifications via FCM
 
-**[GitHub](https://github.com/abhikhokhar)** **[Live Demo](https://whispr-amrt.onrender.com/)**
+**[GitHub](https://github.com/abhikhokhar)** · **[Live Demo](https://whispr-amrt.onrender.com/)**
 
 ---
 
@@ -116,7 +116,7 @@ Full-stack video-sharing application.
 - ImageKit-backed media storage with metadata-driven personalized feed
 - Protected API routes with server/client architecture
 
-**[GitHub](https://vibio.abhikhokhar.tech)**
+**[GitHub](https://github.com/abhikhokhar)** · **[Live Demo](https://vibio.abhikhokhar.tech)**
 
 ---
 
@@ -128,7 +128,7 @@ Travel advisory app with real-time location discovery.
 - Interactive maps with dynamic place markers
 - Rating/price/category filters for location-based recommendations
 
-**[GitHub](https://navigateiq.abhikhokhar.tech)**
+**[GitHub](https://github.com/abhikhokhar)** · **[Live Demo](https://navigateiq.abhikhokhar.tech)**
 
 ---
 
