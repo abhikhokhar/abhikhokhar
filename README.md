@@ -1,17 +1,22 @@
+<a href="https://github.com/abhikhokhar" target="_blank">
+  <img src="https://readme-typing-svg.demolab.com?font=Raleway&weight=600&size=32&duration=3000&pause=1200&color=2BE642&center=true&vCenter=true&width=800&height=70&lines=Full-Stack+Developer;AI+%2F+GenAI+Engineer;RAG+%26+Vector+Search+Builder;B.Tech+%40+NSUT" alt="Typing SVG" />
+</a>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/1af8b5bb-fa00-44c1-b5aa-c75e988437e4" width="100%" />
+</div>
+
 <div align="center">
 
-# Abhi Khokhar
-
-**Full-Stack Developer · AI Engineer · RAG & GenAI Builder**
-
-B.Tech, Instrumentation & Control Engineering — NSUT
 I build production AI systems — not prompt wrappers.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-abhikhokhar.live-000?style=for-the-badge&logo=vercel&logoColor=white)](https://abhikhokhar.tech)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abhikhokhar.tech-000?style=for-the-badge&logo=vercel&logoColor=white)](https://abhikhokhar.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhi-khokhar-131851284/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhikhokhar)
 
 </div>
+
+---
 
 ---
 
@@ -125,16 +130,6 @@ Travel advisory app with real-time location discovery.
 
 ---
 
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=abhikhokhar&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhikhokhar&layout=compact&theme=tokyonight&hide_border=true" width="30%" />
-
-</div>
-
----
 
 <div align="center">
 
