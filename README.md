@@ -1,98 +1,143 @@
-<!-- Profile README.md -->
-
-<a href="https://github.com/abhikhokhar" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=Raleway&weight=600&size=50&duration=300&pause=1500&color=2BE642&center=true&vCenter=true&width=1080&height=150&lines=Hello%2C+I+am+Abhi+Khokhar!;Welcome+to+my+profile!;%20" alt="Typing SVG"/>
-</a>
 <div align="center">
-<img src="https://github.com/user-attachments/assets/1af8b5bb-fa00-44c1-b5aa-c75e988437e4" align="center" style="width: 100%"/>
+
+# Abhi Khokhar
+
+**Full-Stack Developer · AI Engineer · RAG & GenAI Builder**
+
+B.Tech, Instrumentation & Control Engineering — NSUT
+I build production AI systems — not prompt wrappers.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-abhikhokhar.live-000?style=for-the-badge&logo=vercel&logoColor=white)](https://abhikhokhar.tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhi-khokhar-131851284/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhikhokhar)
+
 </div>
 
+---
 
+## About
 
+I design and ship full-stack applications with real AI infrastructure underneath — RAG pipelines, vector databases, semantic retrieval, and LLM integration — not just API calls to a chat model. My work spans backend architecture, cloud deployment, and building systems that stay reliable in production.
 
-
-
-<h3 align="center">A passionate MERN stack developer </h3>
-
-<p align="center">
-  <img src="./gitbg.png" align="center" style="width: 100%" alt="Abhi Khokhar" />
-  
-</p>
-
-
-## 🙋‍♂️ About Me
-
-- **Hi, I'm [Abhi Khokhar](https://abhikhokhar.tech/)**
-- 🌱 I’m currently learning **NextJS** and diving deep into the **full stack**.
-- 🎓 3rd-year **B.Tech** student exploring the exciting world of development.
-- 💻 I’m passionate about **web development** and building amazing Projects
-- 🚀 I’m looking to collaborate on **frontend and full-stack projects**
-- 📫 You can reach me at: [abhikhokhar](https://abhikhokhar.tech/)
+**Currently focused on:** RAG systems · vector search (pgvector) · LLM-backed applications · scalable backend architecture
 
 ---
 
-## 💻 Tech Stack:
+## Tech Stack
 
-**Languages & Tools:**
-
-![HTML5](https://img.shields.io/badge/-HTML5-orange?logo=html5&logoColor=white&style=for-the-badge)
-![CSS3](https://img.shields.io/badge/-CSS3-blue?logo=css3&logoColor=white&style=for-the-badge)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/-JavaScript-yellow?logo=javascript&logoColor=white&style=for-the-badge)
-![ReactJS](https://img.shields.io/badge/-ReactJS-61DAFB?logo=react&logoColor=white&style=for-the-badge)
-![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-38B2AC?logo=tailwindcss&logoColor=white&style=for-the-badge)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) 
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) 
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) 
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) 
-![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**Tools I Use:**
-
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=for-the-badge)
-![VSCode](https://img.shields.io/badge/-VS%20Code-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge)
-![Figma](https://img.shields.io/badge/-Figma-FF7262?logo=figma&logoColor=white&style=for-the-badge)
+| | |
+|---|---|
+| **Languages** | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Tailwind](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socket.io&logoColor=white) |
+| **AI / GenAI** | ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square) `RAG` `Vector Embeddings` `Semantic Search` `LLM Integration` |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) `pgvector` ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
+| **Cloud / DevOps** | ![AWS](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazonaws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) |
+| **Auth / Security** | `NextAuth.js` `JWT` `bcrypt` `OTP Verification` |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
 
 ---
 
+## AI Engineering
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/abhi_khokhar_23) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abhikhokhar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abhikhokhar2004@gmail.com) 
+I work with retrieval-first architectures — grounding LLM output in real, retrieved context instead of relying on model memory alone.
 
+```mermaid
+flowchart LR
+    A[Document] --> B[Chunking]
+    B --> C[Embeddings]
+    C --> D[(pgvector)]
+    E[Query] --> D
+    D --> F[Semantic Retrieval]
+    F --> G[Gemini]
+    G --> H[Grounded Response]
+```
 
-## ✨ My Work
-
-### Featured Projects
-
-📫 **[CloudAPI-Explorer](https://github.com/abhikhokhar/CloudAPI-Explorer)** - An  intuitive weather app with API interagation to fetch and display real-time weather data
-
-
-💻 **[E-Commerce Website](https://github.com/abhikhokhar/ecommerce-site)** - A professional and responsive e-commerce web application.
-
-
-
-
-
-🚀 **[Password Generator](https://github.com/abhikhokhar/password-generator)** - A customizable password generator built with ReactJS and Tailwind CSS.
-
+**Core competencies:** document chunking · vector embeddings · semantic retrieval · context-aware generation · AI chat systems · AI-driven evaluation systems
 
 ---
 
-## 🌐 Let's Connect
+## Deployment & Infrastructure
 
-[![GitHub](https://img.shields.io/badge/-GitHub-333?logo=github&logoColor=white&style=for-the-badge)](https://github.com/abhikhokhar)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/abhikhokhar)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-4CAF50?style=for-the-badge)](https://abhikhokhar.live)
+```mermaid
+flowchart LR
+    A[GitHub] --> B[AWS EC2 / Ubuntu]
+    B --> C[Docker Compose]
+    C --> D[Next.js + PostgreSQL/pgvector]
+    D --> E[Nginx]
+    E --> F[Cloudflare + HTTPS]
+```
+
+Applications are containerized, reverse-proxied, and served over HTTPS — built and shipped the way production systems actually run.
 
 ---
 
-![Developer Banner](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
+## Featured Projects
 
+### 🧠 [Optivus AI](https://optivus.abhikhokhar.tech) — Flagship Project
+AI-powered career intelligence platform built on a real RAG pipeline.
 
-### Made with ❤️ by [Abhi Khokhar](https://abhikhokhar.tech/)
+`Next.js` `RAG` `PostgreSQL + pgvector` `Docker` `AWS EC2` `Dodo Payments`
+
+- Resume/JD chunking → embeddings → **pgvector** semantic search → Gemini-grounded responses
+- **AI Resume Chat** and **AI Mock Interview** with follow-up questions generated from prior answers
+- Monetized via **Dodo Payments** with signature-verified webhooks for Pro access control
+- Dockerized, deployed on AWS EC2 behind Nginx + Cloudflare
+
+**[GitHub](https://github.com/abhikhokhar)** · **[Live Demo](https://optivus.abhikhokhar.tech)**
+
+---
+
+### 💬 Whispr AI
+Full-stack anonymous messaging platform with real-time delivery.
+
+`Next.js` `MongoDB` `Socket.IO` `Groq` `Firebase Cloud Messaging`
+
+- Real-time chat with typing indicators via Socket.IO
+- Groq-powered AI message suggestions
+- OTP-verified auth with JWT + bcrypt, push notifications via FCM
+
+**[GitHub](https://github.com/abhikhokhar)** **[Live Demo](https://whispr-amrt.onrender.com/)**
+
+---
+
+### 🎬 Vibio
+Full-stack video-sharing application.
+
+`Next.js` `MongoDB Atlas` `ImageKit` `NextAuth`
+
+- ImageKit-backed media storage with metadata-driven personalized feed
+- Protected API routes with server/client architecture
+
+**[GitHub](https://vibio.abhikhokhar.tech)**
+
+---
+
+### 🗺️ NavigateIQ
+Travel advisory app with real-time location discovery.
+
+`React` `Material UI` `Google Maps API` `RapidAPI`
+
+- Interactive maps with dynamic place markers
+- Rating/price/category filters for location-based recommendations
+
+**[GitHub](https://navigateiq.abhikhokhar.tech)**
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=abhikhokhar&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhikhokhar&layout=compact&theme=tokyonight&hide_border=true" width="30%" />
+
+</div>
+
+---
+
+<div align="center">
+
+**[Portfolio](https://abhikhokhar.tech) · [LinkedIn](https://www.linkedin.com/in/abhi-khokhar-131851284/) · [GitHub](https://github.com/abhikhokhar)**
+
+</div>
