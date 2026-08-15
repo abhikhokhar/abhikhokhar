@@ -81,7 +81,7 @@ Applications are containerized, reverse-proxied, and served over HTTPS — built
 
 ## Featured Projects
 
-### 🧠 [Optivus AI](https://optivus.abhikhokhar.tech) — Flagship Project
+### 🧠 [Optivus AI](https://optivus.abhikhokhar.tech)
 AI-powered career intelligence platform built on a real RAG pipeline.
 
 `Next.js` `RAG` `PostgreSQL + pgvector` `Docker` `AWS EC2` `Dodo Payments`
