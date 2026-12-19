@@ -95,6 +95,20 @@ AI-powered career intelligence platform built on a real RAG pipeline.
 
 ---
 
+### 🤖 Lyftr AI
+Full-stack AI chatbot with multi-turn conversations, persistent chat history, and intelligent response handling.
+
+`React` `FastAPI` `Pyhon` `LiteLLM` `Postgress SQL` `Docker` `Caching`
+
+- Integrated Google Gemini through LiteLLM with automatic API-key failover and response caching.
+- Implemented multi-turn chat sessions with persistent conversation history.
+- Built per-message analytics tracking token usage, response latency, model selection, and cache hits.
+- Deployed frontend on Vercel and FastAPI backend on Render, with Neon PostgreSQL for production storage.
+
+**[GitHub](https://github.com/Lyftr.ai)** · **[Live Demo](https://lyftr-ai.abhikhokhar.com/)**
+
+---
+
 ### 💬 Whispr AI
 Full-stack anonymous messaging platform with real-time delivery.
 
