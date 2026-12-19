@@ -149,6 +149,6 @@ Travel advisory app with real-time location discovery.
 
 <div align="center">
 
-**[Portfolio](https://abhikhokhar.tech) · [LinkedIn](https://www.linkedin.com/in/abhi-khokhar-131851284/) · [GitHub](https://github.com/abhikhokhar)**
+**[Portfolio](https://abhikhokhar.com) · [LinkedIn](https://www.linkedin.com/in/abhi-khokhar-131851284/)**
 
 </div>
