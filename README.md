@@ -12,7 +12,7 @@
 
 Turning LLMs into grounded, retrieval-backed systems — RAG pipelines, vector search, and real infrastructure behind the API calls
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-abhikhokhar.tech-000?style=for-the-badge&logo=vercel&logoColor=white)](https://abhikhokhar.tech)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abhikhokhar.tech-000?style=for-the-badge&logo=vercel&logoColor=white)](https://abhikhokhar.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhi-khokhar-131851284/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhikhokhar)
 
